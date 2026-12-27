@@ -5,17 +5,89 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-11-16T14:28:33.594Z"
+      "ultimaEjecucion": "2026-12-27T03:47:56.627Z"
     },
     {
       "id": "backend-arquitectura",
       "nombre": "Backend y arquitectura",
       "consulta": "Novedades recientes sobre backend, arquitectura de software, bases de datos y sistemas distribuidos",
       "frecuenciaHoras": 24,
-      "ultimaEjecucion": "2026-11-16T04:12:57.067Z"
+      "ultimaEjecucion": "2026-12-27T03:48:00.622Z"
     }
   ],
   "novedades": [
+    {
+      "titulo": "AWS redefine el desarrollo de software con nuevas herramientas de gobernanza y verificación",
+      "resumen": "AWS ha presentado en su congreso mundial re:Invent 2026 herramientas enfocadas en la gobernanza y verificación del código automatizado, buscando asegurar la calidad del software antes de su despliegue en producción.",
+      "fuente": "Silicon",
+      "url": "https://www.silicon.es/aws-redefine-el-desarrollo-de-software-2586638",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-27T03:48:00.622Z"
+    },
+    {
+      "titulo": "DuckDB 2.0.0 detecta accesos de agentes de IA, señalando una tendencia en el desarrollo agéntico",
+      "resumen": "La nueva versión LTS de DuckDB incorpora la capacidad de detectar accesos de agentes de IA, reflejando la creciente integración de procesos automatizados en el acceso a conjuntos de datos productivos.",
+      "fuente": "VitD",
+      "url": "https://www.vitd.at/es/aktuelles/artikel/duckdb-200-erkennt-ki-agenten-signal-fuer-agentische-entwicklung",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-27T03:48:00.622Z"
+    },
+    {
+      "titulo": "Microsoft Fabric introduce índices vectoriales y búsqueda vectorial en su base de datos SQL",
+      "resumen": "Microsoft Fabric ha lanzado la disponibilidad general de índices vectoriales y búsqueda vectorial en su base de datos SQL, mejorando la eficiencia en el manejo de datos complejos.",
+      "fuente": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/es-mx/fabric/get-started/whats-new",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-27T03:48:00.622Z"
+    },
+    {
+      "titulo": "Broadcom anuncia funciones de seguridad continua para bases de datos en nube privada e híbrida con TrueSource",
+      "resumen": "Broadcom ha presentado un paquete de funciones de seguridad continua para TrueSource Data Services, su oferta de distribuciones comerciales de motores de datos de código abierto, previsto para finales de enero de 2027.",
+      "fuente": "Revista Cloud",
+      "url": "https://revistacloud.com/broadcom-truesource-bases-datos-codigo-abierto-nube-privada-hibrida/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-27T03:48:00.622Z"
+    },
+    {
+      "titulo": "OpenAI lanza Skydive, una apuesta para llevar ChatGPT más allá de los chats",
+      "resumen": "OpenAI ha presentado Skydive, una función para la aplicación de escritorio de ChatGPT que permite controlar aplicaciones, gestionar archivos, navegar por internet y editar documentos mediante la voz o texto en tiempo real.",
+      "fuente": "Cincodías",
+      "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-15/openai-lanza-skydive.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T03:47:56.627Z"
+    },
+    {
+      "titulo": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
+      "resumen": "SAP ha iniciado conversaciones exclusivas para adquirir la start-up francesa Pigment, creadora de una plataforma de planificación empresarial nativa de inteligencia artificial.",
+      "fuente": "Cincodías",
+      "url": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T03:47:56.627Z"
+    },
+    {
+      "titulo": "WebMCP llega a Opera: IA para reservar mesa o realizar compras desde el navegador",
+      "resumen": "Opera ha anunciado soporte nativo para WebMCP en Opera One, GX, Air y Neon, convirtiéndose en el primer navegador en integrar esta tecnología.",
+      "fuente": "Cincodías",
+      "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-11/webmcp-llega-navegador-opera.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T03:47:56.627Z"
+    },
+    {
+      "titulo": "OpenAI Voyager promete resolver problemas que llevaban años atascados con ayuda de su nueva IA",
+      "resumen": "OpenAI ha presentado Voyager, un programa de colaboración que ofrece a empresas y organizaciones de investigación acceso a capacidades emergentes de IA y desarrolla herramientas adaptadas a cada proyecto.",
+      "fuente": "Cincodías",
+      "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-21/openai-voyager-promete-resolver-problemas-que-llevaban-anos-atascados-con-ayuda-de-su-nueva-ia.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T03:47:56.627Z"
+    },
+    {
+      "titulo": "Anthropic reabre temores: ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
+      "resumen": "Anthropic estima que para mediados de 2027 podrían surgir sistemas de IA capaces de mejorarse sustancialmente con poca intervención humana y realizar tareas de gran valor económico.",
+      "fuente": "El País",
+      "url": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-prevé-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T03:47:56.627Z"
+    },
     {
       "titulo": "Arkaiu Systems, Uva de Emprendimiento de Radio Algeciras",
       "resumen": "Arkaiu Systems, una startup de San Roque, ha sido seleccionada entre las cinco ganadoras del Startup Andalucía Roadshow 2026 y ha recibido la Uva del Emprendimiento de Radio Algeciras.",
@@ -743,78 +815,6 @@
       "url": "https://www.technexus.com.ar/noticias/el-futuro-de-postgres-ecosistema-y-evolucion-tecnica/",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-01T10:56:53.840Z"
-    },
-    {
-      "titulo": "Análisis Técnico: Retrospectiva de Bases de Datos 2025",
-      "resumen": "Un análisis de las transformaciones críticas en bases de datos durante 2025, destacando la adopción de PostgreSQL en proyectos nuevos, mejoras en MongoDB 7.0 y el auge de los sistemas HTAP según el benchmark de Pavlo (CMU).",
-      "fuente": "Norvik Tech",
-      "url": "https://norvik.tech/dynamic/analisis-bases-datos-2025-retrospectiva-tecnica",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-01T10:56:53.840Z"
-    },
-    {
-      "titulo": "Backend development en 2026: ¿Qué ha cambiado, qué importa y qué aprender a continuación?",
-      "resumen": "El desarrollo backend ahora incluye APIs impulsadas por IA, flujos de trabajo agentes y herramientas como Claude Code, además de los fundamentos tradicionales. Este artículo explora cómo ha evolucionado el campo en 2026.",
-      "fuente": "The New Stack",
-      "url": "https://thenewstack.io/backend-development/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-01T10:56:53.840Z"
-    },
-    {
-      "titulo": "Logitech presenta el MX Master 4 Developer Edition, un ratón diseñado para desarrolladores",
-      "resumen": "Logitech ha lanzado una edición especial de su ratón insignia MX Master 4, denominada Developer Edition, con un diseño exclusivo que incorpora elementos icónicos del mundo de la programación, como símbolos y expresiones utilizadas en el desarrollo de software.",
-      "fuente": "El País",
-      "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-10-27/logitech-mx-master-4-developer-edition-oficial.html",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-31T22:57:41.779Z"
-    },
-    {
-      "titulo": "Google presenta Genie 4, una herramienta de IA para crear mundos interactivos en tiempo real",
-      "resumen": "Google ha presentado Genie 4, una herramienta de inteligencia artificial que permite a los usuarios crear y modificar entornos virtuales interactivos en tiempo real, generando música, sonidos ambientales y diálogos junto con el entorno.",
-      "fuente": "AS",
-      "url": "https://as.com/meristation/betech/google-presenta-genie-4-la-herramienta-de-ia-que-permite-a-los-usuarios-crear-mundos-interactivos-modificarlos-e-interactuar-en-tiempo-real-f202610-n/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-31T22:57:41.779Z"
-    },
-    {
-      "titulo": "Anthropic reconoce una intensa competencia en la IA y abre la puerta a nuevas adquisiciones",
-      "resumen": "Anthropic enfrenta una competencia intensa en el mercado de la inteligencia artificial y considera adquisiciones para incorporar tecnologías y talento, incluyendo la reciente compra de Stainless Software por 295 millones de dólares.",
-      "fuente": "Cinco Días",
-      "url": "https://cincodias.elpais.com/companias/2026-10-29/anthropic-reconoce-una-intensa-competencia-en-la-ia-y-abre-la-puerta-a-nuevas-adquisiciones.html",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-31T07:51:16.099Z"
-    },
-    {
-      "titulo": "Mistral lanza Large 4, su nuevo modelo de IA para programación y ciberseguridad",
-      "resumen": "Mistral ha presentado Large 4, un modelo de IA con 1 billón de parámetros, disponible en Hugging Face, que ha obtenido altos puntajes en benchmarks para agentes de programación.",
-      "fuente": "AI Brunch",
-      "url": "https://aibrunch.ai/news/ai-coding",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-30T14:50:02.529Z"
-    },
-    {
-      "titulo": "NVIDIA presenta tres modelos Nemotron para agentes de IA empresariales",
-      "resumen": "NVIDIA ha lanzado tres modelos Nemotron con pesos abiertos, diseñados para ejecutar agentes de IA en servidores locales, incluyendo un modelo de agente visión-lenguaje y una opción compacta para agentes de programación locales.",
-      "fuente": "AI Brunch",
-      "url": "https://aibrunch.ai/news/ai-coding",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-30T14:50:02.529Z"
-    },
-    {
-      "titulo": "Sakana AI libera \"Agentic Scientist\" tras aceptación en ALIFE 2026",
-      "resumen": "Sakana AI ha abierto el código de su sistema de investigación automatizado, \"Agentic Scientist\", que integra diversos agentes de programación en un proceso de investigación estructurado, contribuyendo a un estudio aceptado en ALIFE 2026.",
-      "fuente": "AI Brunch",
-      "url": "https://aibrunch.ai/news/ai-coding",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-30T14:50:02.529Z"
-    },
-    {
-      "titulo": "GitHub Agentic Workflows permite automatizar tareas de código con agentes",
-      "resumen": "GitHub ha abierto Agentic Workflows a todos sus usuarios, permitiendo describir tareas en Markdown y ejecutarlas con agentes dentro de GitHub Actions.",
-      "fuente": "academIArtificial",
-      "url": "https://academiartificial.com/noticias-ia/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-10-30T14:50:02.529Z"
     }
   ]
 }
