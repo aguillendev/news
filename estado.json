@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-27T03:47:56.627Z"
+      "ultimaEjecucion": "2026-12-27T17:41:12.765Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,46 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "Amazon lanza Amazon Ergo, su primer modelo de pesos abiertos para codificación agéntica",
+      "resumen": "Amazon presentó Amazon Ergo, un modelo de pesos abiertos con 1,1 billones de parámetros diseñado para codificación agéntica, ofreciendo un contexto de 1 millón de tokens y precios competitivos en Amazon Bedrock.",
+      "fuente": "IA Compa",
+      "url": "https://iacompa.com/es/noticias/empresas/tipos/nube-y-desarrollo",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T17:41:12.765Z"
+    },
+    {
+      "titulo": "Vercel MCP integra herramientas de AI Gateway para agentes de IA",
+      "resumen": "Vercel MCP añadió cuatro herramientas de AI Gateway, permitiendo a los agentes generar texto e imágenes, realizar preguntas de decisión tipadas y extraer campos tipados de texto, PDF e imágenes.",
+      "fuente": "IA Compa",
+      "url": "https://iacompa.com/es/noticias/empresas/tipos/nube-y-desarrollo",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T17:41:12.765Z"
+    },
+    {
+      "titulo": "GitHub y Microsoft impulsan correcciones de código asistidas por IA para proyectos de código abierto",
+      "resumen": "Ambas compañías presentaron los resultados del proyecto piloto Codename MDASH, que procesó miles de hallazgos generados por IA para identificar errores reales en proyectos comunitarios.",
+      "fuente": "Aleph Tech",
+      "url": "https://alephramos.com/ediciones/aleph-tech-2026-11-18.pdf#page=4",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T17:41:12.765Z"
+    },
+    {
+      "titulo": "GitHub presenta Agent Host Protocol para mantener sesiones de desarrollo activas en múltiples equipos",
+      "resumen": "GitHub anunció el Agent Host Protocol, un estándar abierto diseñado para sincronizar sesiones interactivas de agentes de IA en múltiples entornos, permitiendo la continuidad de tareas sin pérdidas de contexto.",
+      "fuente": "Aleph Tech",
+      "url": "https://alephramos.com/ediciones/aleph-tech-2026-11-18.pdf#page=4",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T17:41:12.765Z"
+    },
+    {
+      "titulo": "Databricks detalla la ramificación de Lakebase para pruebas de CI/CD",
+      "resumen": "Databricks explicó cómo su base de datos serverless Postgres Lakebase utiliza ramificación copy-on-write para ofrecer copias aisladas y editables de datos de producción en menos de 60 segundos, mejorando las pruebas de CI/CD.",
+      "fuente": "DigitalNeuron",
+      "url": "https://digitalneuron.net/es/news",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-27T17:41:12.765Z"
+    },
     {
       "titulo": "AWS redefine el desarrollo de software con nuevas herramientas de gobernanza y verificación",
       "resumen": "AWS ha presentado en su congreso mundial re:Invent 2026 herramientas enfocadas en la gobernanza y verificación del código automatizado, buscando asegurar la calidad del software antes de su despliegue en producción.",
@@ -775,46 +815,6 @@
       "url": "https://snapbyte.dev/topics/backend",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-02T19:55:35.225Z"
-    },
-    {
-      "titulo": "ClickHouse 2025: Mejoras en infraestructura y rendimiento",
-      "resumen": "ClickHouse ha implementado mejoras significativas en infraestructura, incluyendo SharedCatalog para coordinación de metadatos y mejoras en escalabilidad vertical y horizontal, además de expandir su presencia global.",
-      "fuente": "ClickHouse",
-      "url": "https://clickhouse.com/blog/clickhouse-2025-roundup",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-02T19:55:35.225Z"
-    },
-    {
-      "titulo": "PostgreSQL 18 mejora rendimiento y facilita actualizaciones",
-      "resumen": "PostgreSQL 18 introduce un nuevo subsistema de E/S que incrementa el rendimiento hasta tres veces al leer desde el almacenamiento y facilita las actualizaciones de versión principal, acelerando los tiempos de actualización.",
-      "fuente": "PostgreSQL",
-      "url": "https://www.postgresql.org/about/press/presskit18/es/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-02T19:55:35.225Z"
-    },
-    {
-      "titulo": "OpenAI presenta Dots, agentes capaces de asumir responsabilidades continuas",
-      "resumen": "OpenAI ha presentado Dots, agentes desarrollados con GPT-6 Astra que pueden asumir responsabilidades continuas dentro de los límites definidos por el usuario, mejorando la colaboración entre humanos e IA.",
-      "fuente": "TechRadar",
-      "url": "https://global.techradar.com/es-mx/ai-platforms-assistants/chatgpt/devday-2026-openai-presenta-mas-de-20-novedades-incluidos-nuevos-agentes-y-gpt-6-1-sol",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-01T17:28:57.709Z"
-    },
-    {
-      "titulo": "Google presenta Genie 4, la herramienta de IA que permite a los usuarios crear mundos interactivos, modificarlos e interactuar en tiempo real",
-      "resumen": "Google ha presentado Genie 4, una herramienta de IA que permite a los usuarios crear y modificar mundos virtuales interactivos en tiempo real, generando música, sonidos ambientales y diálogos junto con el entorno.",
-      "fuente": "AS",
-      "url": "https://as.com/meristation/betech/google-presenta-genie-4-la-herramienta-de-ia-que-permite-a-los-usuarios-crear-mundos-interactivos-modificarlos-e-interactuar-en-tiempo-real-f202610-n/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-01T17:28:57.709Z"
-    },
-    {
-      "titulo": "Postgres: De base de datos relacional a hub de datos moderno",
-      "resumen": "PostgreSQL está consolidando su posición como un hub de datos versátil, integrando arquitecturas modernas como OLAP y almacenamiento en la nube mediante extensiones críticas. Esta evolución permite a los equipos simplificar sus pipelines de datos reduciendo la dependencia de ETLs complejos.",
-      "fuente": "TechNexus",
-      "url": "https://www.technexus.com.ar/noticias/el-futuro-de-postgres-ecosistema-y-evolucion-tecnica/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-01T10:56:53.840Z"
     }
   ]
 }
