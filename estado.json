@@ -5,17 +5,73 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-27T17:41:12.765Z"
+      "ultimaEjecucion": "2026-12-28T09:09:51.377Z"
     },
     {
       "id": "backend-arquitectura",
       "nombre": "Backend y arquitectura",
       "consulta": "Novedades recientes sobre backend, arquitectura de software, bases de datos y sistemas distribuidos",
       "frecuenciaHoras": 24,
-      "ultimaEjecucion": "2026-12-27T03:48:00.622Z"
+      "ultimaEjecucion": "2026-12-28T09:09:55.051Z"
     }
   ],
   "novedades": [
+    {
+      "titulo": "SQLite 3.55.0 es la primera versión escrita en parte con asistentes de IA",
+      "resumen": "La versión 3.55.0 de SQLite incorpora asistentes de inteligencia artificial en su desarrollo, respondiendo a la creciente automatización en la programación.",
+      "fuente": "dataprix.net",
+      "url": "https://dataprix.net/category/bases-de-datos/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-28T09:09:55.051Z"
+    },
+    {
+      "titulo": "Pinecone publica pg_pinecone, búsqueda vectorial abierta para PostgreSQL",
+      "resumen": "Pinecone ha lanzado pg_pinecone, una extensión de código abierto que mejora la búsqueda vectorial en PostgreSQL, acelerando la recuperación de registros similares.",
+      "fuente": "dataprix.net",
+      "url": "https://dataprix.net/category/bases-de-datos/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-28T09:09:55.051Z"
+    },
+    {
+      "titulo": "AWS lleva el branching de bases de datos a Aurora PostgreSQL para que los agentes prueben migraciones",
+      "resumen": "AWS ha introducido ramas aisladas en Aurora PostgreSQL, permitiendo a los agentes probar migraciones sin afectar la base de datos principal.",
+      "fuente": "dataprix.net",
+      "url": "https://dataprix.net/category/bases-de-datos/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-28T09:09:55.051Z"
+    },
+    {
+      "titulo": "Mason convierte la réplica de lectura de Postgres en un motor columnar sobre DuckDB",
+      "resumen": "Mason ha presentado una réplica de lectura ligera para PostgreSQL, construida sobre almacenamiento columnar, mejorando el rendimiento de las consultas.",
+      "fuente": "dataprix.net",
+      "url": "https://dataprix.net/category/bases-de-datos/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-28T09:09:55.051Z"
+    },
+    {
+      "titulo": "Red Hat AI 3.5 refuerza la seguridad y la observabilidad",
+      "resumen": "Red Hat AI 3.5 amplía su cartera de IA con funciones de seguridad, observabilidad y gobernanza, permitiendo evaluar modelos antes de su implementación.",
+      "fuente": "e3mag.com",
+      "url": "https://e3mag.com/es/hechos-comunitarios/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-28T09:09:55.051Z"
+    },
+    {
+      "titulo": "Investigadores de la UPV desarrollan una tecnología que mejora la calidad de las resonancias cerebrales clínicas",
+      "resumen": "Investigadores del Instituto ITACA de la Universitat Politècnica de València han desarrollado CAHAL, una herramienta de inteligencia artificial que mejora la calidad de las resonancias cerebrales clínicas, facilitando el análisis de enfermedades como el alzhéimer y la es ... .",
+      "fuente": "Cadena SER",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/27/investigadores-de-la-upv-desarrollan-una-tecnologia-que-mejora-la-calidad-de-las-resonancias-cerebrales-clinicas-radio-valencia/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-28T09:09:51.377Z"
+    },
+    {
+      "titulo": "Kate Crawford: \"Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA\"",
+      "resumen": "La investigadora Kate Crawford expresa su preocupación sobre el desarrollo de IA autorrecursiva, donde los modelos de IA diseñan y entrenan a sus sucesores, reduciendo la supervisión humana y aumentando los riesgos asociados.",
+      "fuente": "El País",
+      "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-28T09:09:51.377Z"
+    },
     {
       "titulo": "Amazon lanza Amazon Ergo, su primer modelo de pesos abiertos para codificación agéntica",
       "resumen": "Amazon presentó Amazon Ergo, un modelo de pesos abiertos con 1,1 billones de parámetros diseñado para codificación agéntica, ofreciendo un contexto de 1 millón de tokens y precios competitivos en Amazon Bedrock.",
@@ -759,62 +815,6 @@
       "url": "https://origotech.dev/es/",
       "temaId": "desarrollo-ia",
       "fecha": "2026-11-03T22:45:21.390Z"
-    },
-    {
-      "titulo": "Moonshot cierra Kimi K2 a nuevos usuarios y prevé retirarlo antes de fin de año",
-      "resumen": "Desde el 31 de octubre de 2026, Moonshot ha cerrado el acceso a nuevos registros para sus modelos K2 y planea retirarlos antes de finalizar el año.",
-      "fuente": "OrigoTech",
-      "url": "https://origotech.dev/es/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T22:45:21.390Z"
-    },
-    {
-      "titulo": "GitHub Copilot Workspace redefine el desarrollo de software en 2026",
-      "resumen": "GitHub Copilot Workspace ha introducido nuevas funcionalidades que transforman la manera en que los desarrolladores interactúan con el código, ofreciendo un entorno más integrado y eficiente.",
-      "fuente": "Codelan",
-      "url": "https://codelan.cl/noticias/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T22:45:21.390Z"
-    },
-    {
-      "titulo": "Google Antigravity: el nuevo IDE impulsado por IA para desarrolladores",
-      "resumen": "Google ha lanzado Antigravity, un entorno de desarrollo integrado que utiliza inteligencia artificial para asistir en tareas de codificación complejas, mejorando la productividad de los desarrolladores.",
-      "fuente": "Wikipedia",
-      "url": "https://es.wikipedia.org/wiki/Google_Antigravity",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T22:45:21.390Z"
-    },
-    {
-      "titulo": "Microsoft abre su infraestructura de IA a modelos externos y amplía funciones para desarrolladores",
-      "resumen": "Microsoft ha abierto su infraestructura de inteligencia artificial a modelos externos y ha ampliado las funciones para desarrolladores, permitiendo una mayor colaboración y personalización en el desarrollo de soluciones de IA en la nube.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/tecno/2025/05/21/microsoft-abre-su-infraestructura-de-ia-a-modelos-externos-y-amplia-funciones-para-desarrolladores/?outputType=amp-type",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T08:59:44.961Z"
-    },
-    {
-      "titulo": "xAI lanza Grok Build para disputar mercado de programación con IA con Anthropic",
-      "resumen": "xAI ha lanzado Grok Build, un agente de IA enfocado en tareas de desarrollo de software, entrando en fase de pruebas restringidas a suscriptores de pago, con el objetivo de competir en el mercado de programación asistida por IA.",
-      "fuente": "Exame",
-      "url": "https://exame.com/inteligencia-artificial/xai-lanca-grok-build-para-disputar-mercado-de-programacao-com-ia-com-anthropic/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T08:59:44.962Z"
-    },
-    {
-      "titulo": "Gemini 3.7 Flash: IA de Google con precios a la mitad para devs",
-      "resumen": "Google ha lanzado Gemini 3.7 Flash, su último modelo de inteligencia artificial diseñado específicamente para tareas de programación y agentes autónomos, con mejoras sustanciales respecto a versiones anteriores y precios reducidos para desarrolladores.",
-      "fuente": "El Ecosistema Startup",
-      "url": "https://ecosistemastartup.com/gemini-3-7-flash-ia-de-google-con-precios-a-la-mitad-para-devs/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T08:59:44.962Z"
-    },
-    {
-      "titulo": "PHP anuncia próxima actualización de seguridad crítica",
-      "resumen": "PHP lanzará una actualización de seguridad el 21 de octubre de 2026, abordando dos vulnerabilidades críticas, cada una con una puntuación CVSS v4.0 de 9.2, instando a los usuarios a actualizar inmediatamente.",
-      "fuente": "Snapbyte.dev",
-      "url": "https://snapbyte.dev/topics/backend",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-02T19:55:35.225Z"
     }
   ]
 }
