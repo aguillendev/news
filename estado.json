@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-28T09:09:51.377Z"
+      "ultimaEjecucion": "2026-12-29T04:05:35.232Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,22 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "Google lanza minis, así es el rival que quiere competir con Dots de OpenAI",
+      "resumen": "Google ha presentado minis, agentes de IA especializados que funcionan como subagentes de Gemini y buscan competir con Dots de OpenAI y Muse de Meta.",
+      "fuente": "El País",
+      "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-10/google-minis-competir-dots-openai.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-29T04:05:35.232Z"
+    },
+    {
+      "titulo": "La IA de Anthropic fuerza a las compañías tradicionales de software a la concentración y la búsqueda de adquisiciones",
+      "resumen": "La irrupción de la inteligencia artificial de Anthropic y otras compañías ha forzado a las empresas tradicionales de software a adquirir tecnología y consolidarse para adaptarse a nuevos modelos de negocio.",
+      "fuente": "El País",
+      "url": "https://elpais.com/economia/2026-12-28/la-ia-de-anthropic-fuerza-a-las-companias-tradicionales-de-software-a-la-concentracion-y-la-busqueda-de-adquisiciones.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-29T04:05:35.232Z"
+    },
     {
       "titulo": "SQLite 3.55.0 es la primera versión escrita en parte con asistentes de IA",
       "resumen": "La versión 3.55.0 de SQLite incorpora asistentes de inteligencia artificial en su desarrollo, respondiendo a la creciente automatización en la programación.",
@@ -799,22 +815,6 @@
       "url": "https://siliconangle.com/2025/11/18/microsoft-updates-database-portfolio-adds-open-source-offerings/",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-03T22:45:25.921Z"
-    },
-    {
-      "titulo": "Supabase Select 2026: Multigres, OrioleDB y dbarena",
-      "resumen": "Supabase ha presentado tres soluciones open source —Multigres, OrioleDB y dbarena— diseñadas para abordar problemas históricos de PostgreSQL, como la falta de alta disponibilidad y la deuda operativa del VACUUM.",
-      "fuente": "Ecosistema Startup",
-      "url": "https://ecosistemastartup.com/supabase-select-2026-multigres-orioledb-y-dbarena/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-03T22:45:25.921Z"
-    },
-    {
-      "titulo": "Marvell adquiere Lumentum por 115.000 millones de dólares en acciones, apostando por la óptica de la IA",
-      "resumen": "Marvell ha acordado la compra de Lumentum en un trato de acciones valorado en 115.000 millones de dólares, buscando fortalecer su presencia en el sector de la óptica aplicada a la inteligencia artificial.",
-      "fuente": "OrigoTech",
-      "url": "https://origotech.dev/es/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-03T22:45:21.390Z"
     }
   ]
 }
