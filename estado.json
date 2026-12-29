@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-29T04:05:35.232Z"
+      "ultimaEjecucion": "2026-12-29T21:58:56.479Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,14 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "Redefiniendo el IDE: inteligencia accesible en todas partes",
+      "resumen": "JetBrains ha integrado su inteligencia de código en diversos editores y plataformas, incluyendo VS Code y Grok Build, y ha presentado JetBrains Focus, un nuevo entorno de trabajo que combina código y agentes.",
+      "fuente": "El blog de JetBrains",
+      "url": "https://blog.jetbrains.com/es/blog/2026/12/15/redefiniendo-el-ide-inteligencia-accesible-en-todas-partes-intelligence-delivered-everywhere/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-29T21:58:56.479Z"
+    },
     {
       "titulo": "PostgreSQL 19 facilita la gestión de cargas de trabajo a gran escala",
       "resumen": "La nueva versión de PostgreSQL introduce el comando `REPACK (CONCURRENTLY)` para reorganizar y optimizar tablas sin interrumpir operaciones en ejecución, y la extensión `pg_plan_advice` para mejorar la estabilidad de los planes de ejecución y el rendimiento de las consultas.",
@@ -805,14 +813,6 @@
       "resumen": "Orange ha introducido MentorIA, una aplicación diseñada para fomentar el aprendizaje autónomo en estudiantes de 4.º de ESO, utilizando el método socrático para estimular el razonamiento y evitar que los alumnos deleguen sus tareas en modelos generativos.",
       "fuente": "Cinco Días",
       "url": "https://cincodias.elpais.com/companias/2026-10-23/orange-entra-en-el-negocio-de-la-inteligencia-artificial-con-el-lanzamiento-de-mentoria.html",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T17:48:13.761Z"
-    },
-    {
-      "titulo": "Logitech presenta el MX Master 4 Developer Edition, ratón para desarrolladores",
-      "resumen": "Logitech ha lanzado el MX Master 4 Developer Edition, una edición limitada de su ratón insignia dedicada a la comunidad de desarrolladores, que incluye un acabado mate con grabados láser inspirados en la programación y funciones personalizables para mejorar la productividad.",
-      "fuente": "Cinco Días",
-      "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-10-27/logitech-mx-master-4-developer-edition-oficial.html",
       "temaId": "desarrollo-ia",
       "fecha": "2026-11-05T17:48:13.761Z"
     }
