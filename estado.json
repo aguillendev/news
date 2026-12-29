@@ -12,10 +12,50 @@
       "nombre": "Backend y arquitectura",
       "consulta": "Novedades recientes sobre backend, arquitectura de software, bases de datos y sistemas distribuidos",
       "frecuenciaHoras": 24,
-      "ultimaEjecucion": "2026-12-28T09:09:55.051Z"
+      "ultimaEjecucion": "2026-12-29T14:22:14.955Z"
     }
   ],
   "novedades": [
+    {
+      "titulo": "PostgreSQL 19 facilita la gestión de cargas de trabajo a gran escala",
+      "resumen": "La nueva versión de PostgreSQL introduce el comando `REPACK (CONCURRENTLY)` para reorganizar y optimizar tablas sin interrumpir operaciones en ejecución, y la extensión `pg_plan_advice` para mejorar la estabilidad de los planes de ejecución y el rendimiento de las consultas.",
+      "fuente": "PostgreSQL",
+      "url": "https://www.postgresql.org/about/press/presskit19/es/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-29T14:22:14.955Z"
+    },
+    {
+      "titulo": "AWS presenta herramientas de gobernanza y verificación para el desarrollo de software",
+      "resumen": "Durante el congreso AWS re:Invent 2026, AWS anunció nuevas herramientas enfocadas en la gobernanza y verificación del software, permitiendo a los desarrolladores asegurar la calidad del código antes de su despliegue en producción.",
+      "fuente": "Silicon",
+      "url": "https://www.silicon.es/aws-redefine-el-desarrollo-de-software-2586638",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-29T14:22:14.955Z"
+    },
+    {
+      "titulo": "DuckDB 2.0.0 introduce detección de accesos de agentes de IA",
+      "resumen": "La versión LTS de DuckDB 2.0.0 mejora el modo servidor, añade soporte para E/S asíncrona y disparadores SQL, y detecta accesos de agentes de IA, reflejando la creciente automatización en el desarrollo de bases de datos.",
+      "fuente": "VitD",
+      "url": "https://www.vitd.at/es/aktuelles/artikel/duckdb-200-erkennt-ki-agenten-signal-fuer-agentische-entwicklung",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-29T14:22:14.955Z"
+    },
+    {
+      "titulo": "Microsoft Fabric lanza índices y búsqueda vectorial en bases de datos SQL",
+      "resumen": "Microsoft Fabric ha incorporado índices vectoriales y capacidades de búsqueda vectorial en su base de datos SQL, mejorando el rendimiento en consultas complejas y análisis de datos.",
+      "fuente": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/es-es/azure/synapse-analytics/whats-new",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-29T14:22:14.955Z"
+    },
+    {
+      "titulo": "Supabase utiliza agentes de IA para aprovisionar el 60% de nuevas bases de datos",
+      "resumen": "Supabase ha implementado agentes de IA que ahora son responsables del 60% del aprovisionamiento de nuevas bases de datos, optimizando la eficiencia y autonomía en la gestión de infraestructuras.",
+      "fuente": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/tecnologia/agentes-de-ia-ya-aprovisionan-el-60-de-las-nuevas-bases-de-datos-de-supabase/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-29T14:22:14.955Z"
+    },
     {
       "titulo": "Google lanza minis, así es el rival que quiere competir con Dots de OpenAI",
       "resumen": "Google ha presentado minis, agentes de IA especializados que funcionan como subagentes de Gemini y buscan competir con Dots de OpenAI y Muse de Meta.",
@@ -775,46 +815,6 @@
       "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-10-27/logitech-mx-master-4-developer-edition-oficial.html",
       "temaId": "desarrollo-ia",
       "fecha": "2026-11-05T17:48:13.761Z"
-    },
-    {
-      "titulo": "TanStack DB 1.0 RC1: Going All In on Oracles",
-      "resumen": "TanStack DB ha lanzado la versión candidata 1.0 RC1, enfocándose en la integración con oráculos para mejorar la fiabilidad y el rendimiento en aplicaciones que requieren datos externos.",
-      "fuente": "TanStack Blog",
-      "url": "https://tanstack.com/blog?library=db",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-05T01:56:03.502Z"
-    },
-    {
-      "titulo": "Reunión de la comunidad de datos de .NET",
-      "resumen": "Microsoft ha organizado una reunión mensual de la comunidad de datos de .NET, donde se discuten temas como el análisis de código estático de T-SQL y las últimas novedades en Entity Framework Core.",
-      "fuente": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/es-es/ef/core/learn-more/community-standups",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-05T01:56:03.502Z"
-    },
-    {
-      "titulo": "Automatización Python para ahorrar tiempo y reducir errores",
-      "resumen": "NEXONEXT ofrece soluciones en Python para automatizar procesos empresariales, incluyendo dashboards, monitorización e integraciones, con el objetivo de reducir errores y mejorar el control del negocio.",
-      "fuente": "NEXONEXT",
-      "url": "https://www.nexonext.es/python",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-05T01:56:03.502Z"
-    },
-    {
-      "titulo": "GPT-5.3-Codex impulsa la programación y mejora el desarrollo de software",
-      "resumen": "OpenAI ha lanzado GPT-5.3-Codex, su IA más potente hasta la fecha para tareas automatizadas de ingeniería de software, destacándose por su rendimiento superior en benchmarks como SWE-Bench Pro y Terminal-Bench 2.0, y por su capacidad para auto-generarse durante su desarrollo.",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/inteligencia-artificial/gpt-5-3-codex-openai/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T01:55:59.141Z"
-    },
-    {
-      "titulo": "Microsoft actualiza su portafolio de bases de datos e introduce ofertas de código abierto",
-      "resumen": "Microsoft ha anunciado actualizaciones en su portafolio de bases de datos, incluyendo la disponibilidad general de Azure DocumentDB y SQL Server 2025, así como la vista previa privada de Azure HorizonDB, una base de datos en la nube basada en PostgreSQL.",
-      "fuente": "SiliconANGLE",
-      "url": "https://siliconangle.com/2025/11/18/microsoft-updates-database-portfolio-adds-open-source-offerings/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-03T22:45:25.921Z"
     }
   ]
 }
