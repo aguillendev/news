@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-29T21:58:56.479Z"
+      "ultimaEjecucion": "2026-12-30T11:28:59.640Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,46 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "Microsoft amplía Agensh 1.6 para que equipos de agentes colaboren también fuera del código",
+      "resumen": "La nueva versión permite encargar trabajos como la redacción de un informe desde Claude Code, Codex o Copilot y seguir las aportaciones de cada agente.",
+      "fuente": "Microsoft Research",
+      "url": "https://www.ianoticias.org/29-dic-2026-microsoft-amplia-agensh-1-6-para-que-equipos-de-agentes-colaboren-tambien-fuera-del-codigo/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-30T11:28:59.640Z"
+    },
+    {
+      "titulo": "Qwen Code 0.34.0 permite ejecutar un plan sin arrastrar todo el historial del chat",
+      "resumen": "La interfaz web ofrece dos opciones al aprobar un plan. El agente puede seguir en la conversación original o empezar otra con las instrucciones aprobadas. En ambos casos trabaja sobre los mismos archivos.",
+      "fuente": "Qwen Code",
+      "url": "https://www.ianoticias.org/29-dic-2026-qwen-code-0-34-0-permite-ejecutar-un-plan-sin-arrastrar-todo-el-historial-del-chat/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-30T11:28:59.640Z"
+    },
+    {
+      "titulo": "Sand.ai publica MAGI-2 para generar vídeo y sonido en una sola pasada",
+      "resumen": "El equipo ha publicado los pesos del modelo base y el código para ejecutarlo.",
+      "fuente": "Sand.ai",
+      "url": "https://www.ianoticias.org/28-dic-2026-sand-ai-publica-magi-2-para-generar-video-y-sonido-en-una-sola-pasada/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-30T11:28:59.640Z"
+    },
+    {
+      "titulo": "Duo 1.2 publica dos variantes de su generador de vídeo para conversaciones en tiempo real",
+      "resumen": "inclusionAI distribuye los archivos del componente visual de Duo 1.2 en una versión destilada y otra de precisión reducida. El sistema está pensado para seguir escuchando y viendo mientras responde.",
+      "fuente": "inclusionAI",
+      "url": "https://www.ianoticias.org/28-dic-2026-duo-1-2-publica-dos-variantes-de-su-generador-de-video-para-conversaciones-en-tiempo-real/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-30T11:28:59.640Z"
+    },
+    {
+      "titulo": "Netlify permite corregir una tarea en marcha y dejar otras tres en cola en Agent Runners",
+      "resumen": "En la nueva interfaz, una instrucción puede cambiar el trabajo que el agente ya ha empezado o esperar su turno como encargo independiente. La diferencia importa incluso si se cierra la pestaña.",
+      "fuente": "Netlify",
+      "url": "https://www.ianoticias.org/28-dic-2026-netlify-permite-corregir-una-tarea-en-marcha-y-dejar-otras-tres-en-cola-en-agent-runners/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-30T11:28:59.640Z"
+    },
     {
       "titulo": "Redefiniendo el IDE: inteligencia accesible en todas partes",
       "resumen": "JetBrains ha integrado su inteligencia de código en diversos editores y plataformas, incluyendo VS Code y Grok Build, y ha presentado JetBrains Focus, un nuevo entorno de trabajo que combina código y agentes.",
@@ -775,46 +815,6 @@
       "url": "https://snapbyte.dev/topics/backend",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-06T04:36:59.078Z"
-    },
-    {
-      "titulo": "Ubuntu no ha parcheado vulnerabilidad crítica en el kernel de Linux desde 2016",
-      "resumen": "Ubuntu no ha parcheado la vulnerabilidad crítica CVE-2026-98432 en el kernel de Linux, presente desde 2016, mientras que Debian y otras distribuciones han implementado correcciones. Se informa que Anthropic construyó un exploit funcional que otorga acceso root. A fecha de 2 de noviembre de 2026, todas las versiones soportadas de Ubuntu, incluyendo LTS, permanecen vulnerables, lo que ha llevado al autor a desconectar servidores Ubuntu y planificar su migración tras perder confianza en las actualizaciones de seguridad críticas prometidas por Canonical.",
-      "fuente": "Snapbyte.dev",
-      "url": "https://snapbyte.dev/topics/backend",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-06T04:36:59.078Z"
-    },
-    {
-      "titulo": "OpenAI adquiere Pierre Computer para competir con GitHub",
-      "resumen": "OpenAI ha anunciado la adquisición de Pierre Computer, una startup de herramientas para desarrolladores, con el objetivo de integrar su función de almacenamiento de código en Codex y ofrecer una alternativa a GitHub, especialmente tras los problemas de fiabilidad que ha experimentado la plataforma de Microsoft.",
-      "fuente": "Axios",
-      "url": "https://www.axios.com/2026/11/04/openai-pierre-computer-github",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T17:48:13.761Z"
-    },
-    {
-      "titulo": "IBM destaca el impacto de la IA generativa en el desarrollo de software",
-      "resumen": "IBM ha publicado un artículo que resalta cómo la inteligencia artificial generativa está transformando el proceso de desarrollo de software, mejorando la productividad, precisión e innovación al automatizar tareas clave como la generación de código y la optimización de pruebas.",
-      "fuente": "IBM",
-      "url": "https://www.ibm.com/es-es/think/topics/ai-in-software-development",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T17:48:13.761Z"
-    },
-    {
-      "titulo": "PUNTUEUS lanza BAAI.EUS, creador de páginas web impulsado por IA en euskera",
-      "resumen": "PUNTUEUS ha presentado BAAI.EUS, una plataforma que integra el modelo de inteligencia artificial en euskera Latxa, permitiendo a empresas y particulares crear y gestionar páginas web profesionales con dominio .eus sin necesidad de conocimientos avanzados de programación.",
-      "fuente": "Cadena SER",
-      "url": "https://cadenaser.com/euskadi/2026/10/30/baaieus-nace-el-primer-creador-de-paginas-web-impulsado-por-la-inteligencia-artificial-vasca-latxa-radio-san-sebastian/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T17:48:13.761Z"
-    },
-    {
-      "titulo": "Orange lanza MentorIA, aplicación de inteligencia artificial educativa",
-      "resumen": "Orange ha introducido MentorIA, una aplicación diseñada para fomentar el aprendizaje autónomo en estudiantes de 4.º de ESO, utilizando el método socrático para estimular el razonamiento y evitar que los alumnos deleguen sus tareas en modelos generativos.",
-      "fuente": "Cinco Días",
-      "url": "https://cincodias.elpais.com/companias/2026-10-23/orange-entra-en-el-negocio-de-la-inteligencia-artificial-con-el-lanzamiento-de-mentoria.html",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-05T17:48:13.761Z"
     }
   ]
 }
