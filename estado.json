@@ -12,10 +12,50 @@
       "nombre": "Backend y arquitectura",
       "consulta": "Novedades recientes sobre backend, arquitectura de software, bases de datos y sistemas distribuidos",
       "frecuenciaHoras": 24,
-      "ultimaEjecucion": "2026-12-29T14:22:14.955Z"
+      "ultimaEjecucion": "2026-12-30T18:55:52.402Z"
     }
   ],
   "novedades": [
+    {
+      "titulo": "AWS renueva Amplify: alojamiento, base de datos e inicio de sesión en un comando y pensado para agentes",
+      "resumen": "AWS ha presentado una nueva versión de Amplify que incluye alojamiento, base de datos e inicio de sesión con un solo comando, optimizado para agentes de IA.",
+      "fuente": "([themorning.dev](https://themorning.dev/es/topic/backend?utm_source=openai))",
+      "url": "https://themorning.dev/es/topic/backend",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-30T18:55:52.402Z"
+    },
+    {
+      "titulo": "Node.js 24.23.0 refuerza la seguridad contra el bypass de control de acceso de red",
+      "resumen": "La versión 24.23.0 de Node.js, lanzada el 30 de noviembre de 2026, mejora la seguridad al prevenir el bypass de control de acceso de red.",
+      "fuente": "([themorning.dev](https://themorning.dev/es/topic/backend?utm_source=openai))",
+      "url": "https://themorning.dev/es/topic/backend",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-30T18:55:52.402Z"
+    },
+    {
+      "titulo": "Lovable borra las bases de datos de Test el 1 de diciembre de 2026: qué revisar esta semana",
+      "resumen": "Lovable eliminará permanentemente las bases de datos de Test que quedaron desconectadas de la aplicación el 1 de diciembre de 2026.",
+      "fuente": "([themorning.dev](https://themorning.dev/es/topic/backend?utm_source=openai))",
+      "url": "https://themorning.dev/es/topic/backend",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-30T18:55:52.402Z"
+    },
+    {
+      "titulo": "IBM Cloud amplía la disponibilidad de Cloud Databases Gen 2 a nuevas regiones",
+      "resumen": "IBM Cloud ha ampliado la disponibilidad de Cloud Databases Gen 2 a nuevas regiones, incluyendo Sídney, Osaka, Tokio, Toronto, Madrid, Londres, Washington, Dallas y São Paulo.",
+      "fuente": "([cloud.ibm.com](https://cloud.ibm.com/docs/cloud-databases-gen2?locale=es&topic=cloud-databases-gen2-databases-relnotes&utm_source=openai))",
+      "url": "https://cloud.ibm.com/docs/cloud-databases-gen2?locale=es&topic=cloud-databases-gen2-databases-relnotes",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-30T18:55:52.402Z"
+    },
+    {
+      "titulo": "Microsoft Fabric HorizonDB incorpora PostgreSQL a Fabric en versión preliminar",
+      "resumen": "Microsoft Fabric HorizonDB, una nueva oferta de bases de datos en fase de vista previa, incorporará PostgreSQL directamente a Microsoft Fabric, permitiendo conectar aplicaciones, análisis de datos e inteligencia artificial en un único lugar.",
+      "fuente": "([news.microsoft.com](https://news.microsoft.com/events/es/ignite/2026/book-of-news/?WT.mc_id=MVP-311370&utm_source=openai))",
+      "url": "https://news.microsoft.com/events/es/ignite/2026/book-of-news/?WT.mc_id=MVP-311370",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-30T18:55:52.402Z"
+    },
     {
       "titulo": "Microsoft amplía Agensh 1.6 para que equipos de agentes colaboren también fuera del código",
       "resumen": "La nueva versión permite encargar trabajos como la redacción de un informe desde Claude Code, Codex o Copilot y seguir las aportaciones de cada agente.",
@@ -775,46 +815,6 @@
       "url": "https://es.linkedin.com/company/totbits-solutions",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-07T08:06:50.708Z"
-    },
-    {
-      "titulo": "Novedades de SQL Server 2025",
-      "resumen": "SQL Server 2025 introduce mejoras como la compatibilidad con orígenes de datos ODBC mediante PolyBase en Linux, soporte nativo para tipos de origen específicos y compatibilidad con TDS 8.0 para PolyBase.",
-      "fuente": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/es-es/sql/sql-server/what-s-new-in-sql-server-2025",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-07T08:06:50.708Z"
-    },
-    {
-      "titulo": "Bases de datos emergentes: Neon, SurrealDB, Turso, EdgeDB; ventajas y casos prácticos",
-      "resumen": "Se destacan bases de datos emergentes como Neon, SurrealDB, Turso y EdgeDB, que ofrecen soluciones innovadoras para arquitecturas distribuidas, aplicaciones globales y edge computing.",
-      "fuente": "Programación en Castellano",
-      "url": "https://programacion.net/articulo/bases_de_datos_emergentes%3A_neon-_surrealdb-_turso-_edgedb%3B_ventajas_y_casos_prcticos_3453",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-07T08:06:50.708Z"
-    },
-    {
-      "titulo": "Xbox presenta Xbox Labs, su nueva división para revolucionar los videojuegos y dar una nueva vida a los juegos antiguos",
-      "resumen": "Xbox ha anunciado Xbox Labs, una nueva división experimental que reunirá a desarrolladores, ingenieros y científicos para explorar tecnologías emergentes y transformar la creación, ejecución y disfrute de los videojuegos, incluyendo la adaptación de juegos antiguos a plataformas modernas.",
-      "fuente": "AS",
-      "url": "https://as.com/meristation/noticias/xbox-presenta-xbox-labs-su-nueva-division-para-revolucionar-los-videojuegos-y-dar-una-nueva-vida-a-los-juegos-antiguos-f202610-n/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-07T08:06:45.163Z"
-    },
-    {
-      "titulo": "ArtCraft: Suite de código abierto que replica aplicaciones de Adobe",
-      "resumen": "ArtCraft es una suite de código abierto creada por Brandon Thomas que busca replicar las principales aplicaciones de Adobe, incluyendo PhotoCraft y LightCraft, ofreciendo una alternativa gratuita y multiplataforma.",
-      "fuente": "Los 40",
-      "url": "https://los40.com/2026/10/12/han-clonado-photoshop-y-el-resto-de-apps-de-adobe-que-es-la-suite-artcraft/",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-06T13:34:18.859Z"
-    },
-    {
-      "titulo": "XERJ: Motor de búsqueda local de IA para indexar código y documentos",
-      "resumen": "XERJ es un motor de búsqueda local de IA que indexa automáticamente código, documentos, registros, PDFs y otros archivos, permitiendo a los agentes recuperar fragmentos relevantes sin necesidad de leer archivos completos. Utiliza tree-sitter para preservar símbolos y números de línea, y ofrece características como búsqueda de texto completo, vectorial, híbrida, RAG, auditoría de seguridad y memoria de agentes, todo a través de una API compatible con Elasticsearch.",
-      "fuente": "Snapbyte.dev",
-      "url": "https://snapbyte.dev/topics/backend",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-06T04:36:59.078Z"
     }
   ]
 }
