@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-30T11:28:59.640Z"
+      "ultimaEjecucion": "2026-12-31T00:48:03.756Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,22 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "JetBrains Air en los IDE: trabaje con sus agentes",
+      "resumen": "Air en los JetBrains IDEs es la parte de Air diseñada para trabajar con agentes justo al lado de su código. En noviembre, su experiencia agéntica pasó a formar parte de los JetBrains IDEs con la versión 2026.3, sin necesidad de instalar nada adicional.",
+      "fuente": "JetBrains",
+      "url": "https://blog.jetbrains.com/es/blog/2026/12/15/redefiniendo-el-ide-inteligencia-accesible-en-todas-partes-intelligence-delivered-everywhere/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-31T00:48:03.756Z"
+    },
+    {
+      "titulo": "Copilot Fusion elige y coordina modelos: costes y límites del modo local",
+      "resumen": "Fusion llega a disponibilidad general con selección y coordinación de modelos. El enrutamiento local sigue en preview experimental y mantiene decisiones en la nube.",
+      "fuente": "GitHub",
+      "url": "https://www.puntoes.es/blog/temas/desarrollo/#copilot-fusion-elige-y-coordina-modelos-costes-y-limites-del-modo-local",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-31T00:48:03.756Z"
+    },
     {
       "titulo": "AWS renueva Amplify: alojamiento, base de datos e inicio de sesión en un comando y pensado para agentes",
       "resumen": "AWS ha presentado una nueva versión de Amplify que incluye alojamiento, base de datos e inicio de sesión con un solo comando, optimizado para agentes de IA.",
@@ -797,22 +813,6 @@
       "resumen": "Amazon ha adquirido DuckLabs, la empresa detrás de DuckDB, y ha integrado este motor analítico en Aurora PostgreSQL, permitiendo combinar datos en tiempo real con históricos en Iceberg/Parquet sobre S3 en todas las regiones comerciales.",
       "fuente": "Dev Brief",
       "url": "https://devbrief.dev/backend-fullstack/backend-fullstack-2026-10-19/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-07T08:06:50.708Z"
-    },
-    {
-      "titulo": "Kysely 0.29.7 y 0.28.18: se acabaron los leaks de conexión en transacciones controladas",
-      "resumen": "Las nuevas versiones de Kysely han solucionado problemas de fugas de conexión en transacciones controladas, mejorando la gestión de conexiones en operaciones de base de datos.",
-      "fuente": "Dev Brief",
-      "url": "https://devbrief.dev/backend-fullstack/backend-fullstack-2026-10-19/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-07T08:06:50.708Z"
-    },
-    {
-      "titulo": "NestJS 12: ESM, Standard Schema y observabilidad nativa",
-      "resumen": "La versión 12 de NestJS introduce soporte para módulos ESM, validación de esquemas estándar con Zod, Valibot o ArkType, y un SDK opcional para instrumentación de HTTP, GraphQL, gRPC, microservicios, colas y tareas cron.",
-      "fuente": "TOTBITS SOLUTIONS SL",
-      "url": "https://es.linkedin.com/company/totbits-solutions",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-07T08:06:50.708Z"
     }
