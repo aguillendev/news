@@ -5,7 +5,7 @@
       "nombre": "Desarrollo e IA",
       "consulta": "Novedades recientes sobre desarrollo de software, inteligencia artificial generativa y herramientas para programadores",
       "frecuenciaHoras": 12,
-      "ultimaEjecucion": "2026-12-31T00:48:03.756Z"
+      "ultimaEjecucion": "2026-12-31T17:39:08.852Z"
     },
     {
       "id": "backend-arquitectura",
@@ -16,6 +16,22 @@
     }
   ],
   "novedades": [
+    {
+      "titulo": "Ahora puedes crear tu propia aplicación para el iPhone con ChatGPT sin saber programar",
+      "resumen": "OpenAI ha actualizado Codex para que los usuarios puedan crear y probar prototipos de aplicaciones para iPhone o iPad desde la propia app de ChatGPT, sin saber programar ni mantener un Mac encendido.",
+      "fuente": "Cinco Días",
+      "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-31/ahora-puedes-crear-tu-propia-aplicacion-para-el-iphone-con-chatgpt-sin-saber-programar.html",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-31T17:39:08.852Z"
+    },
+    {
+      "titulo": "Un bilbaíno recrea toda la ciudad con IA y abre la puerta a un futuro GTA ambientado en Bilbao",
+      "resumen": "El desarrollador bilbaíno Aitor Alzola ha creado Bilbao 3D, una recreación virtual de toda la ciudad disponible gratuitamente en bilbao3d.com, utilizando inteligencia artificial y datos abiertos.",
+      "fuente": "Cadena SER",
+      "url": "https://cadenaser.com/euskadi/2026/12/31/un-bilbaino-recrea-toda-la-ciudad-con-ia-y-abre-la-puerta-a-un-futuro-gta-ambientado-en-bilbao-se-pueden-hacer-juegos-de-coches-y-misiones-radio-bilbao/",
+      "temaId": "desarrollo-ia",
+      "fecha": "2026-12-31T17:39:08.852Z"
+    },
     {
       "titulo": "JetBrains Air en los IDE: trabaje con sus agentes",
       "resumen": "Air en los JetBrains IDEs es la parte de Air diseñada para trabajar con agentes justo al lado de su código. En noviembre, su experiencia agéntica pasó a formar parte de los JetBrains IDEs con la versión 2026.3, sin necesidad de instalar nada adicional.",
@@ -799,22 +815,6 @@
       "url": "https://ecosistemastartup.com/supabase-por-que-los-agentes-de-ia-eligen-su-backend/",
       "temaId": "backend-arquitectura",
       "fecha": "2026-11-08T08:25:56.537Z"
-    },
-    {
-      "titulo": "OpenAI planea adquirir Pierre Computer para competir con GitHub",
-      "resumen": "OpenAI tiene previsto adquirir Pierre Computer, una startup de herramientas para desarrolladores cuya tecnología ya está integrada en su producto Codex. Esta adquisición permitirá a OpenAI gestionar el almacenamiento y manejo del código generado por IA, ampliando su papel en el ciclo completo de desarrollo de software.",
-      "fuente": "Axios",
-      "url": "https://www.axios.com/2026/11/04/openai-pierre-computer-github",
-      "temaId": "desarrollo-ia",
-      "fecha": "2026-11-07T21:17:20.314Z"
-    },
-    {
-      "titulo": "Amazon adquiere DuckLabs y estrena DuckDB dentro de Aurora PostgreSQL",
-      "resumen": "Amazon ha adquirido DuckLabs, la empresa detrás de DuckDB, y ha integrado este motor analítico en Aurora PostgreSQL, permitiendo combinar datos en tiempo real con históricos en Iceberg/Parquet sobre S3 en todas las regiones comerciales.",
-      "fuente": "Dev Brief",
-      "url": "https://devbrief.dev/backend-fullstack/backend-fullstack-2026-10-19/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-07T08:06:50.708Z"
     }
   ]
 }
