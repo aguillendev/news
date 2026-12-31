@@ -12,10 +12,34 @@
       "nombre": "Backend y arquitectura",
       "consulta": "Novedades recientes sobre backend, arquitectura de software, bases de datos y sistemas distribuidos",
       "frecuenciaHoras": 24,
-      "ultimaEjecucion": "2026-12-30T18:55:52.402Z"
+      "ultimaEjecucion": "2026-12-31T23:01:13.428Z"
     }
   ],
   "novedades": [
+    {
+      "titulo": "AWS redefine el desarrollo de software",
+      "resumen": "AWS ha presentado nuevas herramientas enfocadas en la gobernanza y verificación del software, buscando asegurar la calidad antes de su producción.",
+      "fuente": "Silicon",
+      "url": "https://www.silicon.es/aws-redefine-el-desarrollo-de-software-2586638",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-31T23:01:13.428Z"
+    },
+    {
+      "titulo": "2027: cuando el código deja de ser el centro",
+      "resumen": "AWS re:Invent 2026 destaca la participación activa de la IA en el funcionamiento de empresas y procesos completos, cambiando el enfoque tradicional del desarrollo de software.",
+      "fuente": "AWS Builder Center",
+      "url": "https://builder.aws.com/content/3N6qm7wYN2c25qDwuEBfo7FVUvi/2027-cuando-el-codigo-deja-de-ser-el-centro",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-31T23:01:13.428Z"
+    },
+    {
+      "titulo": "Supabase compra Turso: bases de datos para agentes IA",
+      "resumen": "Supabase adquiere Turso para ofrecer bases de datos ligeras y escalables, adaptadas a las necesidades de los agentes de inteligencia artificial.",
+      "fuente": "Pangea IA",
+      "url": "https://pangeaia.com/2026/10/03/supabase-turso-bases-datos-agentes-ia/",
+      "temaId": "backend-arquitectura",
+      "fecha": "2026-12-31T23:01:13.428Z"
+    },
     {
       "titulo": "Ahora puedes crear tu propia aplicación para el iPhone con ChatGPT sin saber programar",
       "resumen": "OpenAI ha actualizado Codex para que los usuarios puedan crear y probar prototipos de aplicaciones para iPhone o iPad desde la propia app de ChatGPT, sin saber programar ni mantener un Mac encendido.",
@@ -791,30 +815,6 @@
       "url": "https://los40.com/2026/10/12/han-clonado-photoshop-y-el-resto-de-apps-de-adobe-que-es-la-suite-artcraft/",
       "temaId": "desarrollo-ia",
       "fecha": "2026-11-08T16:28:29.242Z"
-    },
-    {
-      "titulo": "IBM presenta Db2 Serverless: una base de datos sin servidor para desarrolladores y agentes",
-      "resumen": "IBM ha lanzado la vista previa técnica de Db2 Serverless, un servicio de bases de datos nativo de la nube totalmente gestionado que facilita la creación, conexión y escalado de bases de datos sin necesidad de gestionar la infraestructura.",
-      "fuente": "IBM",
-      "url": "https://www.ibm.com/es-es/new/announcements/tech-preview-ibm-db2-serverless",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-08T08:25:56.536Z"
-    },
-    {
-      "titulo": "Novedades del Centro de arquitectura de Azure",
-      "resumen": "Microsoft ha actualizado el Centro de arquitectura de Azure con nuevos artículos sobre actualizaciones de caché controladas por eventos con Azure Managed Redis y Azure Cosmos DB, y almacenamiento en caché de tipo cache-aside con Azure Managed Redis y Azure Database for PostgreSQL.",
-      "fuente": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/es-es/azure/architecture/changelog",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-08T08:25:56.537Z"
-    },
-    {
-      "titulo": "Supabase: por qué los agentes de IA eligen su backend",
-      "resumen": "Supabase ha ganado popularidad entre los agentes de IA como backend debido a su familiaridad y eficiencia, facilitando la creación y gestión de bases de datos por parte de modelos de IA.",
-      "fuente": "Ecosistema Startup",
-      "url": "https://ecosistemastartup.com/supabase-por-que-los-agentes-de-ia-eligen-su-backend/",
-      "temaId": "backend-arquitectura",
-      "fecha": "2026-11-08T08:25:56.537Z"
     }
   ]
 }
